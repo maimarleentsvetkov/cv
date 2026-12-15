@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+<title>Logistika illustratsioon</title>
+<rect width="600" height="600" fill="#e7eee8"/>
+<circle cx="300" cy="300" r="220" fill="#f7f8f2"/>
+<path d="M92 416H510" stroke="#79918a" stroke-width="4" stroke-linecap="round"/>
+<g stroke="#223b37" stroke-width="7" stroke-linejoin="round">
+<rect x="110" y="225" width="253" height="159" rx="8" fill="#a5bba9"/>
+<path d="M363 275h74l61 62v47H363z" fill="#66867b"/>
+<path d="M384 291h44l44 46h-88z" fill="#f7f8f2"/>
+<circle cx="183" cy="387" r="30" fill="#223b37"/><circle cx="432" cy="387" r="30" fill="#223b37"/>
+<circle cx="183" cy="387" r="11" fill="#e7eee8" stroke="none"/><circle cx="432" cy="387" r="11" fill="#e7eee8" stroke="none"/>
+</g>
+<path d="M164 184c35-62 111-88 170-56s94 21 131-17" fill="none" stroke="#66867b" stroke-width="6" stroke-dasharray="11 12" stroke-linecap="round"/>
+<g fill="#223b37"><circle cx="164" cy="184" r="9"/><circle cx="465" cy="111" r="9"/></g>
+<text x="300" y="485" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" letter-spacing="5" fill="#223b37">LOGISTIKA</text>
+</svg>
