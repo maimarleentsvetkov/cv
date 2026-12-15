@@ -1,0 +1,68 @@
+{
+  "nimi": "Mai Marleen",
+  "perekonnanimi": "Tsvetkov",
+  "vanus": null,
+  "email": "mai.marleen.tsvetkov@tktk.ee",
+  "telefon": "+372 5554 5149",
+  "minust": "Olen hakkaja ja ettevõtlik noor tudeng. Käin regulaarselt jõusaalis. Mulle meeldivad uued väljakutsed. Olen meeskonnatöös hea kaaslane. Olen kiire õppija ja meeldib ennast arendada. Pingelistes olukordades jään rahulikuks ning julgen vajadusel abi küsida.",
+  "isikuomadused": [
+    "Hea suhtleja;",
+    "Hea kuulaja;",
+    "Kiire õppija;",
+    "Kohusetundlik;",
+    "Pingelistes olukordades rahulikuks jäämine."
+  ],
+  "haridus": [
+    {
+      "periood": "2024-Praeguseni",
+      "kool": "Tallinna Tehnikakõrgkool"
+    },
+    {
+      "periood": "2021-2024",
+      "kool": "Valgamaa Kutseõppekeskus"
+    }
+  ],
+  "tookogemus": [
+    {
+      "amet": "DSV Road AS - veokorraldaja",
+      "ulesanded": [
+        "Töötasin ettevõtte Rootsi osakonnas, tehes eksport vedusid.",
+        "Veotellimuste haldamine vastavates programmides, veoringide võimalikult efektiivne planeerimine, vahetu suhtlus juhtide ja klientidega, operatiivsete probleemide lahendamine, arvete vormistamine nii klientidele kui vedajatele."
+      ]
+    },
+    {
+      "amet": "Coop Eesti - klienditeenindaja",
+      "ulesanded": [
+        "Töötasin klienditeenindajana, võtsin vastu kaupa, panin kaupa välja, töötasin kassas."
+      ]
+    },
+    {
+      "amet": "Salvest AS - komplekteerija",
+      "ulesanded": [
+        "Töötasin peamiselt laos tellimusi kokku komplekteerides.",
+        "Skänneriga töötamine, elektrilise kui ka mehaanilise rokla juhtimine."
+      ]
+    },
+    {
+      "amet": "Louis Ledra Beach Hotel, Küpros - logistik",
+      "ulesanded": [
+        "Minu töö hõlmas kaupade vastuvõttu, sorteerimist, paigutamist laos ning tellimuste komplekteerimist vastavalt hotelliosakondade vajadustele."
+      ]
+    },
+    {
+      "amet": "Scanfil OÜ - logistik",
+      "ulesanded": [
+        "Töötasin ettevõtte logistikatiimis, kus minu peamine ülesanne oli veotellimuste koostamine ja haldamine. Praktika jooksul sain ülevaate rahvusvahelisest tarneahelast ning logistika igapäevatööst elektroonikatööstuse ettevõttes. Kasutasin mitmesuguseid IKT-vahendeid (nt Microsoft Outlook, Teams) ning õppisin tundma transpordi- ja veopartnerite töökorraldust."
+      ]
+    }
+  ],
+  "oskused": [
+    "Meeskonnatöö",
+    "Veotellimuste haldamine",
+    "Veoringide planeerimine",
+    "Klienditeenindus",
+    "Tellimuste komplekteerimine",
+    "Microsoft Outlook",
+    "Microsoft Teams"
+  ]
+}
