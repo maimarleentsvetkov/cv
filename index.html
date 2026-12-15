@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Curriculum vitae – Mai Marleen Tsvetkov</title>
+  <title>Curriculum vitae</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -11,10 +11,11 @@
     <header class="intro">
       <div class="heading">
         <h1>Curriculum vitae</h1>
-        <p>By Mai Marleen</p>
+        <p id="cv-nimi"></p>
+        <p id="cv-vanus"></p>
       </div>
       <button id="pildikarussell" type="button" aria-label="Vaheta pilti" title="Klõpsa pildi vahetamiseks">
-        <img id="karusselli-pilt" class="portrait" src="pildid/foto1.svg" alt="Mai Marleen Tsvetkov">
+        <img id="karusselli-pilt" class="portrait" src="pildid/foto1.svg" alt="Profiilipilt">
       </button>
       <div class="actions">
         <button id="like" type="button" aria-label="Meeldib" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21S2 14.8 2 7.8C2 2.3 8.7.7 12 5c3.3-4.3 10-2.7 10 2.8C22 14.8 12 21 12 21Z"/></svg></button>
@@ -26,62 +27,26 @@
     <main>
       <section id="minust" class="about">
         <h2>Minust</h2>
-        <p>Olen hakkaja ja ettevõtlik noor tudeng. Käin regulaarselt jõusaalis. Mulle meeldivad uued väljakutsed. Olen meeskonnatöös hea kaaslane. Olen kiire õppija ja meeldib ennast arendada. Pingelistes olukordades jään rahulikuks ning julgen vajadusel abi küsida.</p>
+        <p id="cv-minust"></p>
       </section>
       <section class="qualities">
         <h2>Isikuomadused</h2>
-        <ul>
-          <li>Hea suhtleja;</li>
-          <li>Hea kuulaja;</li>
-          <li>Kiire õppija;</li>
-          <li>Kohusetundlik;</li>
-          <li>Pingelistes olukordades rahulikuks jäämine.</li>
-        </ul>
+        <ul id="cv-isikuomadused"></ul>
       </section>
       <section class="education">
         <h2>Haridus</h2>
-        <div class="education-list">
-          <p><span>2024-Praeguseni</span> <span>Tallinna Tehnikakõrgkool</span></p>
-          <p><span>2021-2024</span> <span>Valgamaa Kutseõppekeskus</span></p>
-        </div>
+        <div class="education-list" id="cv-haridus"></div>
       </section>
       <section class="experience">
         <h2>Töökogemus ja praktika</h2>
-        <div class="jobs">
-          <article>
-            <h3>DSV Road AS - veokorraldaja</h3>
-            <ul>
-              <li>Töötasin ettevõtte Rootsi osakonnas, tehes eksport vedusid.</li>
-              <li>Veotellimuste haldamine vastavates programmides, veoringide võimalikult efektiivne planeerimine, vahetu suhtlus juhtide ja klientidega, operatiivsete probleemide lahendamine, arvete vormistamine nii klientidele kui vedajatele.</li>
-            </ul>
-          </article>
-          <article>
-            <h3>Coop Eesti - klienditeenindaja</h3>
-            <ul><li>Töötasin klienditeenindajana, võtsin vastu kaupa, panin kaupa välja, töötasin kassas.</li></ul>
-          </article>
-          <article>
-            <h3>Salvest AS - komplekteerija</h3>
-            <ul>
-              <li>Töötasin peamiselt laos tellimusi kokku komplekteerides.</li>
-              <li>Skänneriga töötamine, elektrilise kui ka mehaanilise rokla juhtimine.</li>
-            </ul>
-          </article>
-          <article>
-            <h3>Louis Ledra Beach Hotel, Küpros - logistik</h3>
-            <ul><li>Minu töö hõlmas kaupade vastuvõttu, sorteerimist, paigutamist laos ning tellimuste komplekteerimist vastavalt hotelliosakondade vajadustele.</li></ul>
-          </article>
-          <article>
-            <h3>Scanfil OÜ - logistik</h3>
-            <ul><li>Töötasin ettevõtte logistikatiimis, kus minu peamine ülesanne oli veotellimuste koostamine ja haldamine. Praktika jooksul sain ülevaate rahvusvahelisest tarneahelast ning logistika igapäevatööst elektroonikatööstuse ettevõttes. Kasutasin mitmesuguseid IKT-vahendeid (nt Microsoft Outlook, Teams) ning õppisin tundma transpordi- ja veopartnerite töökorraldust.</li></ul>
-          </article>
-        </div>
+        <div class="jobs" id="cv-tookogemus"></div>
       </section>
       <hr>
       <section id="kontakt" class="contact">
         <h2>Kontakt</h2>
         <address>
-          <a href="tel:+37255545149">+372 5554 5149</a>
-          <a href="mailto:mai.marleen.tsvetkov@tktk.ee">mai.marleen.tsvetkov@tktk.ee</a>
+          <a id="cv-telefon"></a>
+          <a id="cv-email"></a>
         </address>
       </section>
       <hr>
@@ -122,6 +87,6 @@
       document.getElementById('terms').hidden = false;
     });
   </script>
-  <script src="script.js"></script>
+  <script src="script.js?v=6"></script>
 </body>
 </html>
