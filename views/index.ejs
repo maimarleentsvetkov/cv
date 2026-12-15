@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Curriculum vitae – <%= cv.nimi %> <%= cv.perekonnanimi %></title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <header class="intro">
+      <div class="heading">
+        <h1>Curriculum vitae</h1>
+        <p>By <%= cv.nimi %> <%= cv.perekonnanimi %></p>
+        <p>Vanus: <%= cv.vanus %></p>
+      </div>
+      <button id="pildikarussell" type="button" aria-label="Vaheta pilti" title="Klõpsa pildi vahetamiseks">
+        <img id="karusselli-pilt" class="portrait" src="pildid/foto1.svg" alt="Profiilipilt">
+      </button>
+      <div class="actions">
+        <button id="like" type="button" aria-label="Meeldib" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21S2 14.8 2 7.8C2 2.3 8.7.7 12 5c3.3-4.3 10-2.7 10 2.8C22 14.8 12 21 12 21Z"/></svg></button>
+        <button id="share" type="button" aria-label="Jaga CV-d"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 12 12-7M6 12l12 7" stroke="currentColor" stroke-width="2.8" fill="none"/><g fill="currentColor"><circle cx="5" cy="12" r="3.5"/><circle cx="18" cy="5" r="3.5"/><circle cx="18" cy="19" r="3.5"/></g></svg></button>
+        <button type="button" onclick="window.print()" aria-label="Prindi CV"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"><path d="M7 8V3h10v5M7 17H3V9h18v8h-4M7 14h10v7H7z"/><path d="M17 11h1"/></svg></button>
+      </div>
+      <p class="status" id="status" role="status"></p>
+    </header>
+    <main>
+      <section id="minust" class="about">
+        <h2>Minust</h2>
+        <p><%= cv.minust %></p>
+      </section>
+      <section class="qualities">
+        <h2>Isikuomadused</h2>
+        <ul>
+          <% cv.isikuomadused.forEach(function (omadus) { %>
+            <li><%= omadus %></li>
+          <% }); %>
+        </ul>
+      </section>
+      <section class="education">
+        <h2>Haridus</h2>
+        <div class="education-list">
+          <% cv.haridus.forEach(function (kirje) { %>
+            <p><span><%= kirje.periood %></span> <span><%= kirje.kool %></span></p>
+          <% }); %>
+        </div>
+      </section>
+      <section class="experience">
+        <h2>Töökogemus ja praktika</h2>
+        <div class="jobs">
+          <% cv.tookogemus.forEach(function (too) { %>
+            <article>
+              <h3><%= too.amet %></h3>
+              <ul>
+                <% too.ulesanded.forEach(function (ulesanne) { %>
+                  <li><%= ulesanne %></li>
+                <% }); %>
+              </ul>
+            </article>
+          <% }); %>
+        </div>
+      </section>
+      <section class="qualities">
+        <h2>Oskused</h2>
+        <ul>
+          <% cv.oskused.forEach(function (oskus) { %>
+            <li><%= oskus %></li>
+          <% }); %>
+        </ul>
+      </section>
+      <hr>
+      <section id="kontakt" class="contact">
+        <h2>Kontakt</h2>
+        <address>
+          <a href="tel:<%= cv.telefon.replace(/\s/g, '') %>"><%= cv.telefon %></a>
+          <a href="mailto:<%= cv.email %>"><%= cv.email %></a>
+        </address>
+      </section>
+      <hr>
+    </main>
+    <footer>
+      <div class="socials" aria-label="Sotsiaalmeedia ikoonid">
+        <span title="Instagram"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="4"><rect x="4" y="4" width="40" height="40" rx="11"/><circle cx="24" cy="24" r="10"/><circle cx="36" cy="12" r="2" fill="currentColor" stroke="none"/></svg></span>
+        <span title="Facebook"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="2" y="2" width="44" height="44" rx="5" fill="currentColor"/><path fill="white" d="M28 46V28h6l1-7h-7v-4c0-2 1-3 3-3h4V8h-6c-7 0-10 4-10 10v3h-5v7h5v18z"/></svg></span>
+        <span title="YouTube"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="2" y="2" width="44" height="44" rx="5" fill="currentColor"/><rect x="9" y="13" width="30" height="22" rx="5" fill="white"/><path d="m21 18 10 6-10 6z" fill="currentColor"/></svg></span>
+      </div>
+      <nav aria-label="Jalus">
+        <a href="#minust">About Me</a>
+        <a href="#kontakt">Contact Me</a>
+        <a href="#terms" id="terms-link">Terms of Use</a>
+      </nav>
+      <p id="terms" hidden>See veebileht on isiklik CV ja koolitöö.</p>
+      <p class="copyright">2026 (c)</p>
+    </footer>
+  </div>
+  <script>
+    const like = document.getElementById('like');
+    like.addEventListener('click', () => {
+      const pressed = like.getAttribute('aria-pressed') === 'true';
+      like.setAttribute('aria-pressed', String(!pressed));
+    });
+    document.getElementById('share').addEventListener('click', async () => {
+      try {
+        if (navigator.share) await navigator.share({ title: document.title, url: location.href });
+        else {
+          await navigator.clipboard.writeText(location.href);
+          document.getElementById('status').textContent = 'Link kopeeritud!';
+        }
+      } catch (e) {
+        if (e.name !== 'AbortError') document.getElementById('status').textContent = 'Kopeeri link brauseri aadressiribalt.';
+      }
+    });
+    document.getElementById('terms-link').addEventListener('click', () => {
+      document.getElementById('terms').hidden = false;
+    });
+  </script>
+  <script src="script.js?v=6"></script>
+</body>
+</html>
