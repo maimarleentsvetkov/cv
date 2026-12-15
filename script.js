@@ -1,7 +1,7 @@
 // Pildikarussell: igal klõpsul kuvatakse järgmine pilt.
 const pildid = [
   { src: "pildid/foto1.svg", alt: "Mai Marleen Tsvetkov" },
-  { src: "pildid/foto2.svg", alt: "Logistika illustratsioon" }
+  { src: "pildid/foto2.svg?v=2", alt: "Mai Marleen kassipoegadega" }
 ];
 
 let praegunePilt = 0;
